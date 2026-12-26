@@ -42,9 +42,9 @@
 
 <p align="center">
 <img src="https://img.shields.io/github/followers/MrMonkey09?style=for-the-badge&logo=github&label=seguidores&color=181717"/>
-<img src="https://img.shields.io/github/stars/MrMonkey09/project-pricer?style=for-the-badge&label=project-pricer&color=f1e8ff"/>
-<img src="https://img.shields.io/github/stars/MrMonkey09/MotoAppAndres?style=for-the-badge&label=MotoApp&color=02569B"/>
-<img src="https://img.shields.io/github/stars/MrMonkey09/MonkeyCastTV?style=for-the-badge&label=MonkeyCastTV&color=00A4DC"/>
+<img src="https://img.shields.io/github/stars/MrMonkey09/MrMonkeyShopWare?style=for-the-badge&label=ShopWare&color=f1e8ff"/>
+<img src="https://img.shields.io/github/stars/MrMonkey09/myPortfolio?style=for-the-badge&label=myPortfolio&color=02569B"/>
+<img src="https://img.shields.io/badge/proyectos%20activos-29%20con%20releases%2Froadmap-00A4DC?style=for-the-badge"/>
 <br>
 <img src="https://img.shields.io/badge/core_stack-Python_%7C_TypeScript_%7C_Go_%7C_Dart-333?style=for-the-badge"/>
 </p>
