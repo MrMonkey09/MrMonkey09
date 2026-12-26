@@ -41,10 +41,14 @@
 <h3>My GitHub Stats</h3>
 
 <p align="center">
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=MrMonkey09&show_icons=true&theme=dark&count_private=false" alt="estadisticas de MrMonkey09" />
-<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=MrMonkey09&show_icons=true&theme=dark&locale=es&layout=compact" alt="lenguajes de MrMonkey09" />
+<img src="https://img.shields.io/github/followers/MrMonkey09?style=for-the-badge&logo=github&label=seguidores&color=181717"/>
+<img src="https://img.shields.io/github/stars/MrMonkey09/project-pricer?style=for-the-badge&label=project-pricer&color=f1e8ff"/>
+<img src="https://img.shields.io/github/stars/MrMonkey09/MotoAppAndres?style=for-the-badge&label=MotoApp&color=02569B"/>
+<img src="https://img.shields.io/github/stars/MrMonkey09/MonkeyCastTV?style=for-the-badge&label=MonkeyCastTV&color=00A4DC"/>
+<br>
+<img src="https://img.shields.io/badge/lenguajes%20fuertes-Python%20·%20TypeScript%20·%20Go%20· Dart%20·%20JS-333?style=for-the-badge"/>
 </p>
 
 <br>
 
-> 🧠 *"El mejor sistema es el que puedes auditar, respaldar y borrar cuando quieras."*
+<p align="center">🧠 <i>"El mejor sistema es el que puedes auditar, respaldar y borrar cuando quieras."</i></p>
