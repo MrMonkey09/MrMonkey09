@@ -46,7 +46,7 @@
 <img src="https://img.shields.io/github/stars/MrMonkey09/MotoAppAndres?style=for-the-badge&label=MotoApp&color=02569B"/>
 <img src="https://img.shields.io/github/stars/MrMonkey09/MonkeyCastTV?style=for-the-badge&label=MonkeyCastTV&color=00A4DC"/>
 <br>
-<img src="https://img.shields.io/badge/lenguajes%20fuertes-Python%20·%20TypeScript%20·%20Go%20· Dart%20·%20JS-333?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/lenguajes%20fuertes-Python%20%C2%B7%20TypeScript%20%C2%B7%20Go%20%C2%B7%20Dart%20%C2%B7%20JS-333?style=for-the-badge"/>
 </p>
 
 <br>
