@@ -1,6 +1,6 @@
 <h1 align="center">Hola 🤘, soy Alfredo y este es mi código.</h1>
 
-🐵 Construyo **sistemas agénticos de IA, herramientas DevOps y productos web** bajo mi ecosistema personal (MrMonkey): agentes que operan apps reales, pipelines de contenido, homelab autoalojado y software para mi empresa TechLottus.
+🐵 Construyo **sistemas agénticos de IA, herramientas DevOps y productos web** bajo mi ecosistema personal (MrMonkey): agentes que operan apps reales, pipelines de contenido, homelab autoalojado y software para mis proyectos y clientes.
 
 <img align="right" alt="Coding" width="300" src="https://i.pinimg.com/originals/81/17/8b/81178b47a8598f0c81c4799f2cdd4057.gif">
 
